@@ -1,4 +1,4 @@
-LeetCode 777 – Swap Adjacent in LR String
+'''LeetCode 777 – Swap Adjacent in LR String
 
 Difficulty: Medium
 Topics: Two Pointers, String
@@ -22,9 +22,10 @@ Skipped remaining X characters and verified that both strings were fully process
 Complexity
 
 Time Complexity: O(n)
-Space Complexity: O(1)
+Space Complexity: O(1)'''
 
 #Solution
+
 class Solution(object):
     def canTransform(self, start, result):
         
