@@ -44,3 +44,4 @@ class Solution:
                 st = mid + 1
 
         return arr[st:st+k]
+    
